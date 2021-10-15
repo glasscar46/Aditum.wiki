@@ -1,7 +1,9 @@
 # Welcome to the Aditum wiki!
 ## To run the app: 
 ***
- * download the necessary dependencies, run `npm install` or `npm i`
- * _go to the front/animal directory and run `npm start`_
- * _go back to the main directory and run `npm start` to start the backend server_
+ * _Go to the front/animal directory 
+ * Download the necessary dependencies, run `npm install` or `npm i`
+ * Run `npm start`_
+ * In a new terminal, _go back to the main directory and activate the virtual environment in directory Sample/Scripts_
+ *  _go back to the main directory and run `python server.py`
 ***
